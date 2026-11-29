@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T12:27:30",
- "as_of": "2026-11-25",
+ "generated_at": "2026-11-29T11:30:53",
+ "as_of": "2026-11-28",
  "season": "2026/27",
  "league": "J1",
  "total_sections": 38,
- "played": 157,
- "pending": 223,
+ "played": 162,
+ "pending": 218,
  "standings": [
   {
    "team": "FC東京",
@@ -22,50 +22,50 @@
    "max": 103,
    "min": 37,
    "prob": {
-    "champ": 52.8,
-    "top3": 86.2,
-    "releg": 0.0,
-    "acl": 0.0
-   }
-  },
-  {
-   "team": "広島",
-   "g": 16,
-   "w": 9,
-   "d": 5,
-   "l": 2,
-   "gf": 36,
-   "ga": 14,
-   "pts": 32,
-   "gd": 22,
-   "rank": 2,
-   "rest": 22,
-   "max": 98,
-   "min": 32,
-   "prob": {
-    "champ": 12.3,
-    "top3": 49.6,
+    "champ": 50.6,
+    "top3": 85.5,
     "releg": 0.0,
     "acl": 0.0
    }
   },
   {
    "team": "柏",
-   "g": 15,
-   "w": 10,
+   "g": 16,
+   "w": 11,
    "d": 1,
    "l": 4,
-   "gf": 31,
-   "ga": 21,
-   "pts": 31,
-   "gd": 10,
-   "rank": 3,
-   "rest": 23,
+   "gf": 34,
+   "ga": 22,
+   "pts": 34,
+   "gd": 12,
+   "rank": 2,
+   "rest": 22,
    "max": 100,
-   "min": 31,
+   "min": 34,
    "prob": {
-    "champ": 15.5,
-    "top3": 55.7,
+    "champ": 22.2,
+    "top3": 66.7,
+    "releg": 0.0,
+    "acl": 0.0
+   }
+  },
+  {
+   "team": "広島",
+   "g": 17,
+   "w": 9,
+   "d": 5,
+   "l": 3,
+   "gf": 37,
+   "ga": 17,
+   "pts": 32,
+   "gd": 20,
+   "rank": 3,
+   "rest": 21,
+   "max": 95,
+   "min": 32,
+   "prob": {
+    "champ": 7.2,
+    "top3": 37.1,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -85,8 +85,29 @@
    "max": 99,
    "min": 30,
    "prob": {
-    "champ": 11.0,
-    "top3": 46.5,
+    "champ": 10.8,
+    "top3": 45.8,
+    "releg": 0.0,
+    "acl": 0.0
+   }
+  },
+  {
+   "team": "神戸",
+   "g": 16,
+   "w": 9,
+   "d": 3,
+   "l": 4,
+   "gf": 27,
+   "ga": 17,
+   "pts": 30,
+   "gd": 10,
+   "rank": 5,
+   "rest": 22,
+   "max": 96,
+   "min": 30,
+   "prob": {
+    "champ": 4.9,
+    "top3": 29.5,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -101,34 +122,13 @@
    "ga": 25,
    "pts": 28,
    "gd": 6,
-   "rank": 5,
+   "rank": 6,
    "rest": 22,
    "max": 94,
    "min": 28,
    "prob": {
-    "champ": 2.4,
-    "top3": 17.2,
-    "releg": 0.0,
-    "acl": 0.0
-   }
-  },
-  {
-   "team": "神戸",
-   "g": 15,
-   "w": 8,
-   "d": 3,
-   "l": 4,
-   "gf": 24,
-   "ga": 16,
-   "pts": 27,
-   "gd": 8,
-   "rank": 6,
-   "rest": 23,
-   "max": 96,
-   "min": 27,
-   "prob": {
-    "champ": 3.6,
-    "top3": 21.7,
+    "champ": 2.5,
+    "top3": 16.5,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -148,93 +148,93 @@
    "max": 92,
    "min": 26,
    "prob": {
-    "champ": 1.1,
-    "top3": 9.5,
+    "champ": 1.0,
+    "top3": 8.9,
     "releg": 0.1,
     "acl": 0.0
    }
   },
   {
    "team": "鹿島",
-   "g": 15,
+   "g": 16,
    "w": 7,
-   "d": 3,
+   "d": 4,
    "l": 5,
-   "gf": 30,
-   "ga": 25,
-   "pts": 24,
+   "gf": 31,
+   "ga": 26,
+   "pts": 25,
    "gd": 5,
    "rank": 8,
-   "rest": 23,
-   "max": 93,
-   "min": 24,
+   "rest": 22,
+   "max": 91,
+   "min": 25,
    "prob": {
-    "champ": 0.9,
-    "top3": 7.2,
+    "champ": 0.5,
+    "top3": 5.4,
     "releg": 0.2,
     "acl": 0.0
    }
   },
   {
    "team": "岡山",
-   "g": 16,
+   "g": 17,
    "w": 7,
-   "d": 2,
+   "d": 3,
    "l": 7,
-   "gf": 19,
-   "ga": 22,
-   "pts": 23,
+   "gf": 20,
+   "ga": 23,
+   "pts": 24,
    "gd": -3,
    "rank": 9,
-   "rest": 22,
-   "max": 89,
-   "min": 23,
+   "rest": 21,
+   "max": 87,
+   "min": 24,
    "prob": {
-    "champ": 0.2,
-    "top3": 2.3,
-    "releg": 0.9,
+    "champ": 0.1,
+    "top3": 1.6,
+    "releg": 1.0,
     "acl": 0.0
    }
   },
   {
    "team": "浦和",
-   "g": 16,
+   "g": 17,
    "w": 7,
    "d": 2,
-   "l": 7,
+   "l": 8,
    "gf": 26,
-   "ga": 33,
+   "ga": 34,
    "pts": 23,
-   "gd": -7,
+   "gd": -8,
    "rank": 10,
-   "rest": 22,
-   "max": 89,
+   "rest": 21,
+   "max": 86,
    "min": 23,
    "prob": {
-    "champ": 0.2,
-    "top3": 2.8,
-    "releg": 0.7,
+    "champ": 0.1,
+    "top3": 1.1,
+    "releg": 1.3,
     "acl": 0.0
    }
   },
   {
    "team": "京都",
-   "g": 15,
-   "w": 5,
+   "g": 16,
+   "w": 6,
    "d": 4,
    "l": 6,
-   "gf": 21,
-   "ga": 24,
-   "pts": 19,
-   "gd": -3,
+   "gf": 25,
+   "ga": 25,
+   "pts": 22,
+   "gd": 0,
    "rank": 11,
-   "rest": 23,
+   "rest": 22,
    "max": 88,
-   "min": 19,
+   "min": 22,
    "prob": {
-    "champ": 0.0,
-    "top3": 0.9,
-    "releg": 3.1,
+    "champ": 0.1,
+    "top3": 1.6,
+    "releg": 1.3,
     "acl": 0.0
    }
   },
@@ -255,49 +255,70 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.2,
-    "releg": 8.2,
+    "releg": 8.1,
+    "acl": 0.0
+   }
+  },
+  {
+   "team": "清水",
+   "g": 17,
+   "w": 5,
+   "d": 3,
+   "l": 9,
+   "gf": 12,
+   "ga": 26,
+   "pts": 18,
+   "gd": -14,
+   "rank": 13,
+   "rest": 21,
+   "max": 81,
+   "min": 18,
+   "prob": {
+    "champ": 0.0,
+    "top3": 0.1,
+    "releg": 17.1,
     "acl": 0.0
    }
   },
   {
    "team": "Ｃ大阪",
-   "g": 16,
+   "g": 17,
    "w": 4,
    "d": 6,
-   "l": 6,
-   "gf": 18,
-   "ga": 30,
+   "l": 7,
+   "gf": 19,
+   "ga": 34,
    "pts": 18,
-   "gd": -12,
-   "rank": 13,
-   "rest": 22,
-   "max": 84,
+   "gd": -15,
+   "rank": 14,
+   "rest": 21,
+   "max": 81,
    "min": 18,
    "prob": {
     "champ": 0.0,
     "top3": 0.1,
-    "releg": 10.6,
+    "releg": 17.1,
     "acl": 0.0
    }
   },
   {
    "team": "千葉",
-   "g": 16,
+   "g": 17,
    "w": 4,
    "d": 4,
-   "l": 8,
-   "gf": 18,
-   "ga": 26,
+   "l": 9,
+   "gf": 19,
+   "ga": 29,
    "pts": 16,
-   "gd": -8,
-   "rank": 14,
-   "rest": 22,
-   "max": 82,
+   "gd": -10,
+   "rank": 15,
+   "rest": 21,
+   "max": 79,
    "min": 16,
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 19.6,
+    "releg": 29.4,
     "acl": 0.0
    }
   },
@@ -311,14 +332,14 @@
    "ga": 23,
    "pts": 15,
    "gd": -11,
-   "rank": 15,
+   "rank": 16,
    "rest": 22,
    "max": 81,
    "min": 15,
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 28.2,
+    "releg": 28.4,
     "acl": 0.0
    }
   },
@@ -332,27 +353,6 @@
    "ga": 27,
    "pts": 15,
    "gd": -12,
-   "rank": 16,
-   "rest": 22,
-   "max": 81,
-   "min": 15,
-   "prob": {
-    "champ": 0.0,
-    "top3": 0.0,
-    "releg": 28.1,
-    "acl": 0.0
-   }
-  },
-  {
-   "team": "清水",
-   "g": 16,
-   "w": 4,
-   "d": 3,
-   "l": 9,
-   "gf": 11,
-   "ga": 26,
-   "pts": 15,
-   "gd": -15,
    "rank": 17,
    "rest": 22,
    "max": 81,
@@ -360,7 +360,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 30.2,
+    "releg": 27.5,
     "acl": 0.0
    }
   },
@@ -402,7 +402,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 45.9,
+    "releg": 44.2,
     "acl": 0.0
    }
   },
@@ -423,7 +423,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 90.4,
+    "releg": 90.5,
     "acl": 0.0
    }
   }
@@ -2002,51 +2002,51 @@
   {
    "section": 17,
    "date": "2026-11-28",
-   "home": "清水",
-   "away": "浦和",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
-   "venue": "アイスタ"
-  },
-  {
-   "section": 17,
-   "date": "2026-11-28",
    "home": "京都",
    "away": "Ｃ大阪",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
+   "status": "played",
+   "hg": 4,
+   "ag": 1,
    "venue": "サンガＳ"
   },
   {
    "section": 17,
    "date": "2026-11-28",
-   "home": "鹿島",
-   "away": "岡山",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
-   "venue": "メルスタ"
+   "home": "清水",
+   "away": "浦和",
+   "status": "played",
+   "hg": 1,
+   "ag": 0,
+   "venue": "アイスタ"
   },
   {
    "section": 17,
    "date": "2026-11-28",
    "home": "神戸",
    "away": "千葉",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
+   "status": "played",
+   "hg": 3,
+   "ag": 1,
    "venue": "ノエスタ"
+  },
+  {
+   "section": 17,
+   "date": "2026-11-28",
+   "home": "鹿島",
+   "away": "岡山",
+   "status": "played",
+   "hg": 1,
+   "ag": 1,
+   "venue": "メルスタ"
   },
   {
    "section": 17,
    "date": "2026-11-28",
    "home": "柏",
    "away": "広島",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
+   "status": "played",
+   "hg": 3,
+   "ag": 1,
    "venue": "三協Ｆ柏"
   },
   {
