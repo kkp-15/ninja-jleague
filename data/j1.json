@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T20:03:55",
- "as_of": "2026-12-06",
+ "generated_at": "2026-12-12T20:23:42",
+ "as_of": "2026-12-12",
  "season": "2026/27",
  "league": "J1",
  "total_sections": 38,
- "played": 177,
- "pending": 203,
+ "played": 180,
+ "pending": 200,
  "standings": [
   {
    "team": "FC東京",
@@ -22,8 +22,29 @@
    "max": 101,
    "min": 41,
    "prob": {
-    "champ": 53.2,
-    "top3": 89.9,
+    "champ": 52.6,
+    "top3": 90.3,
+    "releg": 0.0,
+    "acl": 0.0
+   }
+  },
+  {
+   "team": "町田",
+   "g": 18,
+   "w": 10,
+   "d": 7,
+   "l": 1,
+   "gf": 37,
+   "ga": 13,
+   "pts": 37,
+   "gd": 24,
+   "rank": 2,
+   "rest": 20,
+   "max": 97,
+   "min": 37,
+   "prob": {
+    "champ": 15.4,
+    "top3": 65.8,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -38,55 +59,34 @@
    "ga": 22,
    "pts": 37,
    "gd": 13,
-   "rank": 2,
+   "rank": 3,
    "rest": 21,
    "max": 100,
    "min": 37,
    "prob": {
-    "champ": 25.0,
-    "top3": 74.8,
-    "releg": 0.0,
-    "acl": 0.0
-   }
-  },
-  {
-   "team": "町田",
-   "g": 17,
-   "w": 9,
-   "d": 7,
-   "l": 1,
-   "gf": 35,
-   "ga": 12,
-   "pts": 34,
-   "gd": 23,
-   "rank": 3,
-   "rest": 21,
-   "max": 97,
-   "min": 34,
-   "prob": {
-    "champ": 10.8,
-    "top3": 53.3,
+    "champ": 24.8,
+    "top3": 75.1,
     "releg": 0.0,
     "acl": 0.0
    }
   },
   {
    "team": "神戸",
-   "g": 17,
+   "g": 18,
    "w": 10,
    "d": 3,
-   "l": 4,
-   "gf": 28,
-   "ga": 17,
+   "l": 5,
+   "gf": 30,
+   "ga": 20,
    "pts": 33,
-   "gd": 11,
+   "gd": 10,
    "rank": 4,
-   "rest": 21,
-   "max": 96,
+   "rest": 20,
+   "max": 93,
    "min": 33,
    "prob": {
-    "champ": 7.3,
-    "top3": 40.9,
+    "champ": 3.7,
+    "top3": 28.6,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -106,8 +106,8 @@
    "max": 92,
    "min": 32,
    "prob": {
-    "champ": 2.8,
-    "top3": 24.3,
+    "champ": 2.7,
+    "top3": 23.7,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -128,7 +128,7 @@
    "min": 28,
    "prob": {
     "champ": 0.3,
-    "top3": 5.9,
+    "top3": 5.5,
     "releg": 0.2,
     "acl": 0.0
    }
@@ -150,7 +150,7 @@
    "prob": {
     "champ": 0.3,
     "top3": 5.3,
-    "releg": 0.2,
+    "releg": 0.1,
     "acl": 0.0
    }
   },
@@ -171,7 +171,7 @@
    "prob": {
     "champ": 0.2,
     "top3": 2.6,
-    "releg": 0.7,
+    "releg": 0.6,
     "acl": 0.0
    }
   },
@@ -190,9 +190,9 @@
    "max": 85,
    "min": 25,
    "prob": {
-    "champ": 0.1,
+    "champ": 0.0,
     "top3": 1.3,
-    "releg": 1.1,
+    "releg": 1.3,
     "acl": 0.0
    }
   },
@@ -212,8 +212,8 @@
    "min": 24,
    "prob": {
     "champ": 0.0,
-    "top3": 0.7,
-    "releg": 2.1,
+    "top3": 0.8,
+    "releg": 2.2,
     "acl": 0.0
    }
   },
@@ -234,7 +234,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.6,
-    "releg": 3.0,
+    "releg": 3.1,
     "acl": 0.0
    }
   },
@@ -254,8 +254,50 @@
    "min": 22,
    "prob": {
     "champ": 0.0,
-    "top3": 0.2,
-    "releg": 4.7,
+    "top3": 0.3,
+    "releg": 4.8,
+    "acl": 0.0
+   }
+  },
+  {
+   "team": "清水",
+   "g": 19,
+   "w": 6,
+   "d": 4,
+   "l": 9,
+   "gf": 17,
+   "ga": 30,
+   "pts": 22,
+   "gd": -13,
+   "rank": 13,
+   "rest": 19,
+   "max": 79,
+   "min": 22,
+   "prob": {
+    "champ": 0.0,
+    "top3": 0.1,
+    "releg": 10.3,
+    "acl": 0.0
+   }
+  },
+  {
+   "team": "Ｇ大阪",
+   "g": 18,
+   "w": 4,
+   "d": 7,
+   "l": 7,
+   "gf": 19,
+   "ga": 26,
+   "pts": 19,
+   "gd": -7,
+   "rank": 14,
+   "rest": 20,
+   "max": 79,
+   "min": 19,
+   "prob": {
+    "champ": 0.0,
+    "top3": 0.0,
+    "releg": 18.3,
     "acl": 0.0
    }
   },
@@ -269,14 +311,14 @@
    "ga": 31,
    "pts": 19,
    "gd": -9,
-   "rank": 13,
+   "rank": 15,
    "rest": 20,
    "max": 79,
    "min": 19,
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 18.2,
+    "releg": 18.4,
     "acl": 0.0
    }
   },
@@ -290,48 +332,6 @@
    "ga": 28,
    "pts": 19,
    "gd": -11,
-   "rank": 14,
-   "rest": 20,
-   "max": 79,
-   "min": 19,
-   "prob": {
-    "champ": 0.0,
-    "top3": 0.0,
-    "releg": 19.1,
-    "acl": 0.0
-   }
-  },
-  {
-   "team": "清水",
-   "g": 18,
-   "w": 5,
-   "d": 4,
-   "l": 9,
-   "gf": 14,
-   "ga": 28,
-   "pts": 19,
-   "gd": -14,
-   "rank": 15,
-   "rest": 20,
-   "max": 79,
-   "min": 19,
-   "prob": {
-    "champ": 0.0,
-    "top3": 0.0,
-    "releg": 20.1,
-    "acl": 0.0
-   }
-  },
-  {
-   "team": "Ｃ大阪",
-   "g": 18,
-   "w": 4,
-   "d": 7,
-   "l": 7,
-   "gf": 20,
-   "ga": 35,
-   "pts": 19,
-   "gd": -15,
    "rank": 16,
    "rest": 20,
    "max": 79,
@@ -339,49 +339,49 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 22.0,
+    "releg": 19.7,
+    "acl": 0.0
+   }
+  },
+  {
+   "team": "Ｃ大阪",
+   "g": 19,
+   "w": 4,
+   "d": 7,
+   "l": 8,
+   "gf": 21,
+   "ga": 37,
+   "pts": 19,
+   "gd": -16,
+   "rank": 17,
+   "rest": 19,
+   "max": 76,
+   "min": 19,
+   "prob": {
+    "champ": 0.0,
+    "top3": 0.0,
+    "releg": 30.8,
     "acl": 0.0
    }
   },
   {
    "team": "東京Ｖ",
-   "g": 18,
+   "g": 19,
    "w": 4,
    "d": 6,
-   "l": 8,
+   "l": 9,
    "gf": 14,
-   "ga": 27,
+   "ga": 28,
    "pts": 18,
-   "gd": -13,
-   "rank": 17,
-   "rest": 20,
-   "max": 78,
+   "gd": -14,
+   "rank": 18,
+   "rest": 19,
+   "max": 75,
    "min": 18,
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 27.1,
-    "acl": 0.0
-   }
-  },
-  {
-   "team": "Ｇ大阪",
-   "g": 17,
-   "w": 3,
-   "d": 7,
-   "l": 7,
-   "gf": 18,
-   "ga": 26,
-   "pts": 16,
-   "gd": -8,
-   "rank": 18,
-   "rest": 21,
-   "max": 79,
-   "min": 16,
-   "prob": {
-    "champ": 0.0,
-    "top3": 0.0,
-    "releg": 32.1,
+    "releg": 38.8,
     "acl": 0.0
    }
   },
@@ -402,7 +402,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 51.9,
+    "releg": 54.0,
     "acl": 0.0
    }
   },
@@ -423,7 +423,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 97.6,
+    "releg": 97.4,
     "acl": 0.0
    }
   }
@@ -2202,31 +2202,31 @@
   {
    "section": 19,
    "date": "2026-12-12",
-   "home": "清水",
-   "away": "神戸",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
-   "venue": "アイスタ"
+   "home": "Ｃ大阪",
+   "away": "町田",
+   "status": "played",
+   "hg": 1,
+   "ag": 2,
+   "venue": "ハナサカ"
   },
   {
    "section": 19,
    "date": "2026-12-12",
-   "home": "Ｃ大阪",
-   "away": "町田",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
-   "venue": "ハナサカ"
+   "home": "清水",
+   "away": "神戸",
+   "status": "played",
+   "hg": 3,
+   "ag": 2,
+   "venue": "アイスタ"
   },
   {
    "section": 19,
    "date": "2026-12-12",
    "home": "Ｇ大阪",
    "away": "東京Ｖ",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
+   "status": "played",
+   "hg": 1,
+   "ag": 0,
    "venue": "パナスタ"
   },
   {
@@ -4234,7 +4234,7 @@
   "median": 41,
   "p25": 39,
   "p75": 42,
-  "safe": 43
+  "safe": 44
  },
  "history": [
   {
