@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:37:19",
+ "generated_at": "2026-12-22T11:49:37",
  "as_of": "2026-12-19",
  "season": "2026/27",
  "league": "J1",
@@ -22,8 +22,8 @@
    "max": 99,
    "min": 45,
    "prob": {
-    "champ": 66.3,
-    "top3": 93.1,
+    "champ": 66.7,
+    "top3": 92.8,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -43,8 +43,8 @@
    "max": 92,
    "min": 38,
    "prob": {
-    "champ": 9.0,
-    "top3": 50.3,
+    "champ": 8.9,
+    "top3": 50.4,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -65,7 +65,7 @@
    "min": 38,
    "prob": {
     "champ": 8.4,
-    "top3": 45.5,
+    "top3": 45.6,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -85,8 +85,8 @@
    "max": 91,
    "min": 37,
    "prob": {
-    "champ": 6.2,
-    "top3": 39.0,
+    "champ": 6.1,
+    "top3": 39.3,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -106,8 +106,8 @@
    "max": 93,
    "min": 36,
    "prob": {
-    "champ": 7.6,
-    "top3": 43.4,
+    "champ": 7.5,
+    "top3": 43.3,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -128,7 +128,7 @@
    "min": 34,
    "prob": {
     "champ": 1.7,
-    "top3": 17.1,
+    "top3": 17.0,
     "releg": 0.0,
     "acl": 0.0
    }
@@ -149,7 +149,7 @@
    "min": 31,
    "prob": {
     "champ": 0.4,
-    "top3": 5.2,
+    "top3": 5.3,
     "releg": 0.1,
     "acl": 0.0
    }
@@ -170,7 +170,7 @@
    "min": 31,
    "prob": {
     "champ": 0.3,
-    "top3": 4.7,
+    "top3": 4.8,
     "releg": 0.1,
     "acl": 0.0
    }
@@ -234,7 +234,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.2,
-    "releg": 3.4,
+    "releg": 3.3,
     "acl": 0.0
    }
   },
@@ -255,7 +255,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.3,
-    "releg": 3.5,
+    "releg": 3.4,
     "acl": 0.0
    }
   },
@@ -276,7 +276,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.2,
-    "releg": 3.8,
+    "releg": 3.7,
     "acl": 0.0
    }
   },
@@ -296,7 +296,7 @@
    "min": 23,
    "prob": {
     "champ": 0.0,
-    "top3": 0.0,
+    "top3": 0.1,
     "releg": 8.4,
     "acl": 0.0
    }
@@ -317,8 +317,8 @@
    "min": 23,
    "prob": {
     "champ": 0.0,
-    "top3": 0.0,
-    "releg": 10.3,
+    "top3": 0.1,
+    "releg": 10.4,
     "acl": 0.0
    }
   },
@@ -360,7 +360,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 38.8,
+    "releg": 38.9,
     "acl": 0.0
    }
   },
@@ -381,7 +381,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 47.1,
+    "releg": 47.0,
     "acl": 0.0
    }
   },
@@ -402,7 +402,7 @@
    "prob": {
     "champ": 0.0,
     "top3": 0.0,
-    "releg": 64.1,
+    "releg": 64.3,
     "acl": 0.0
    }
   },
@@ -2501,16 +2501,6 @@
   },
   {
    "section": 21,
-   "date": "2027-02-13",
-   "home": "町田",
-   "away": "千葉",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
-   "venue": "Ｇスタ"
-  },
-  {
-   "section": 21,
    "date": "2027-02-14",
    "home": "東京Ｖ",
    "away": "浦和",
@@ -2518,6 +2508,16 @@
    "hg": null,
    "ag": null,
    "venue": "MUFG国立"
+  },
+  {
+   "section": 21,
+   "date": "2027-02-14",
+   "home": "町田",
+   "away": "千葉",
+   "status": "pending",
+   "hg": null,
+   "ag": null,
+   "venue": "Ｇスタ"
   },
   {
    "section": 22,
@@ -2942,16 +2942,6 @@
   {
    "section": 26,
    "date": "2027-03-13",
-   "home": "町田",
-   "away": "名古屋",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
-   "venue": "Ｇスタ"
-  },
-  {
-   "section": 26,
-   "date": "2027-03-13",
    "home": "京都",
    "away": "川崎Ｆ",
    "status": "pending",
@@ -2978,6 +2968,16 @@
    "hg": null,
    "ag": null,
    "venue": "味スタ"
+  },
+  {
+   "section": 26,
+   "date": "2027-03-14",
+   "home": "町田",
+   "away": "名古屋",
+   "status": "pending",
+   "hg": null,
+   "ag": null,
+   "venue": "Ｇスタ"
   },
   {
    "section": 26,
@@ -3071,7 +3071,7 @@
   },
   {
    "section": 27,
-   "date": "2027-03-20",
+   "date": "2027-03-21",
    "home": "町田",
    "away": "水戸",
    "status": "pending",
@@ -3281,16 +3281,6 @@
   },
   {
    "section": 29,
-   "date": "2027-04-10",
-   "home": "町田",
-   "away": "神戸",
-   "status": "pending",
-   "hg": null,
-   "ag": null,
-   "venue": "Ｇスタ"
-  },
-  {
-   "section": 29,
    "date": "2027-04-11",
    "home": "浦和",
    "away": "柏",
@@ -3318,6 +3308,16 @@
    "hg": null,
    "ag": null,
    "venue": "味スタ"
+  },
+  {
+   "section": 29,
+   "date": "2027-04-11",
+   "home": "町田",
+   "away": "神戸",
+   "status": "pending",
+   "hg": null,
+   "ag": null,
+   "venue": "Ｇスタ"
   },
   {
    "section": 16,
